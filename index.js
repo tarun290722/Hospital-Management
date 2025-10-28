@@ -69,7 +69,8 @@ app.put("/update/:id", async (req, res) => {
   const paitentUpdate = req.params.id;
   const update = await paitent.updateOne(
     { _id: paitentUpdate },
-    { $set: { name: "rijvan khan" } }
+    { $set: { name: "Tarun Sharma
+      " } }
   );
   res.send({
     status: 1,
@@ -82,3 +83,4 @@ app.put("/update/:id", async (req, res) => {
 app.listen(process.env.PORT, () => {
   console.log("server start on port " + process.env.PORT);
 });
+
